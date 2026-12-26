@@ -1,0 +1,54 @@
+{
+  "name": "jornada",
+  "version": "2.1.0",
+  "description": "Gestión diaria y seguimiento comercial (Belsic y Lutech)",
+  "author": "Tomás",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis",
+    "dist:linux": "electron-builder --linux AppImage deb"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^37.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.tomasluciano.jornada",
+    "productName": "Jornada",
+    "files": [
+      "main.js",
+      "preload.js",
+      "db.js",
+      "backup.js",
+      "sync.js",
+      "updater.js",
+      "app/**",
+      "build/icon.png"
+    ],
+    "win": {
+      "icon": "build/icon.png",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "build/icon.png",
+      "category": "Office",
+      "maintainer": "Tomás <tomas@localhost>",
+      "synopsis": "Gestión diaria y seguimiento comercial"
+    },
+    "deb": {
+      "compression": "gz"
+    }
+  },
+  "homepage": "https://tomasluciano.com"
+}

@@ -121,4 +121,4 @@ Para publicar una versión nueva, mirá [RELEASING.md](RELEASING.md); el histori
 
 ## Licencia
 
-Todos los derechos reservados. Si más adelante querés compartirla con otra licencia, reemplazá esta sección.
+Todos los derechos reservados.
